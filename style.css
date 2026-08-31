@@ -38,6 +38,13 @@ nav {
   justify-content: space-between;
   align-items: center;
   text-align: center;
+  background: radial-gradient(#fff, #ffd6d6);
+  position: fixed;
+  z-index: 2000;
+  top: 0;
+  gap: 20px;
+  padding: 0px 20px;
+  width: 100%;
 }
 
 nav img {
@@ -45,30 +52,43 @@ nav img {
   height: 50px;
 }
 
-ul {
+nav ul {
   display: flex;
   align-items: center;
   text-align: center;
 }
 
-ul li {
+nav ul li {
   list-style: none;
 }
 
-ul li a {
+nav ul li a {
   outline: none;
   text-decoration: none;
   padding: 0px 20px;
   color: #555;
 }
 
-ul li a:hover {
+nav ul li a:hover {
   color: #ff523b;
 }
 
-ul li a img {
+nav ul li a img {
   width: 30px;
   height: 30px;
+}
+
+.menu-icon {
+  display: none;
+}
+
+.closing-icon {
+  display: none;
+}
+
+/* mobile nav */
+.mobile-nav {
+  display: none;
 }
 
 /* ul li a img:hover {
@@ -155,7 +175,7 @@ ul li a img {
 .brand {
   background: radial-gradient(#fff, #ffd6d6);
   padding: 20px 0px;
-  margin: 25px 0px;
+  margin: 25px 5px;
   border-top-left-radius: 30px;
   border-top-right-radius: 30px;
 }
@@ -351,6 +371,11 @@ h5 {
   gap: 50px;
 }
 
+.account-col-2 div ul li {
+  list-style: none;
+  text-align: center;
+}
+
 .account-hr {
   height: 4px;
   background-color: #ff523b;
@@ -421,18 +446,29 @@ h5 {
 }
 
 /* cart page */
-
-.cart-header {
+.cart-header-desktop {
+  margin-top: 20px;
   display: flex;
   justify-content: space-between;
   background-color: #ff523b;
   padding: 10px 5px;
 }
 
+.cart-header-mobile {
+  display: none;
+}
+
+.cart-item-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
 .cart-item {
   display: flex;
   margin: 20px 0px;
   justify-content: space-between;
+  gap: 20px;
 }
 
 .cart-img {
@@ -452,16 +488,24 @@ h5 {
   height: 100px;
 }
 
-.cart-img span {
+span {
   color: #ff523b;
   cursor: pointer;
 }
 
-.cart-item h6 {
+.quantity {
   margin-right: 180px;
   border: 2px solid #555;
-  padding: 10px 20px;
+  padding: 10px;
   font-weight: 300;
+}
+
+.quantity-price-desktop {
+  display: block;
+}
+
+.quantity-price-mobile {
+  display: none;
 }
 
 .cart-hr {
@@ -480,10 +524,199 @@ h5 {
   display: flex;
   gap: 250px;
   position: absolute;
-  right: 20%;
+  right: 17%;
 }
 
 .total div p {
   padding: 8px 0px;
   font-weight: 550;
 }
+
+@media (max-width: 680px) {
+  .page-url {
+    display: none;
+  }
+
+  .menu-icon {
+    display: flex;
+    width: 30px;
+    height: 20px;
+    cursor: pointer;
+  }
+
+  /* mobile nav */
+  .mobile-nav {
+    display: flex;
+    /* flex-direction: column; */
+    text-align: center;
+    background-color: #ff523b;
+    opacity: 0.6;
+    position: fixed;
+    z-index: 1000;
+    height: 90vh;
+    gap: 10px;
+
+    /* width: 100%; */
+    margin: 0px;
+    right: 0;
+    top: 8%;
+    padding: 20px 30px;
+  }
+
+  .closing-icon {
+    display: flex;
+    color: white;
+  }
+
+  .mobile-nav img {
+    width: 100px;
+    height: 50px;
+  }
+
+  .mobile-nav ul {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .mobile-nav ul div {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    justify-items: center;
+    align-items: center;
+  }
+
+  .mobile-nav ul li {
+    list-style: none;
+  }
+
+  .mobile-nav ul li a {
+    outline: none;
+    text-decoration: none;
+    padding: 0px 20px;
+    color: white;
+    cursor: pointer;
+  }
+
+  .mobile-nav ul li a img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .divider {
+    width: 20%;
+    height: 2px;
+    display: flex;
+    align-items: center;
+    justify-self: center;
+    text-align: center;
+  }
+
+  .row {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .col-2 img {
+    width: 65%;
+  }
+
+  .brand-row {
+    flex-direction: column;
+  }
+
+  .footer-row {
+    flex-direction: column;
+  }
+
+  /* product */
+  .product-header {
+    flex-direction: column;
+  }
+
+  .row-product {
+    flex-direction: column;
+  }
+
+  select {
+    display: none;
+  }
+
+  /* Account */
+  .account-row {
+    flex-direction: column;
+  }
+
+  .account-container {
+    height: 89vh;
+  }
+
+  /* cart */
+
+  .cart-header {
+    justify-content: center;
+    padding: 10px auto;
+    text-align: center;
+  }
+
+  .cart-header h2 {
+    font-size: 17px;
+  }
+
+  .cart-item {
+    flex-direction: column;
+  }
+
+  .cart-header-desktop {
+    display: none;
+  }
+
+  .cart-header-mobile {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    background-color: #ff523b;
+    padding: 10px 5px;
+  }
+
+  .quantity {
+    margin-right: 0px;
+  }
+
+  .quantity-price-desktop {
+    display: none;
+  }
+
+  .quantity-price-mobile {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .sum-total {
+    display: flex;
+    justify-items: center;
+    align-items: center;
+  }
+
+  .cart-hr {
+    width: 300px;
+    color: #ff523b;
+    height: 5px;
+    background-color: #ff523b;
+    margin: 0px 60px;
+  }
+
+  .total {
+    top: 40%;
+    right: 20%;
+    left: 20%;
+    gap: 90px;
+  }
+}
+
+/* 
+Work on mobile nav-bar logic
+Make products into two rows on mobile view nbvk
+*/

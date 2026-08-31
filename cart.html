@@ -4,16 +4,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>E-store</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
     <header>
-        <div class="header-container">
-            <nav class="product-nav">
+        <div class="header-container-account">
+            <nav>
                 <img src="image1/logo.png" alt="">
-                <ul>
+                <ul class="page-url">
                     <li> <a href="index.html"> Home</a></li>
                     <li> <a href="product.html"> Product </a></li>
                     <li> <a href=""> About</a></li>
@@ -21,80 +21,137 @@
                     <li> <a href="account.html"> Account</a></li>
                     <li> <a href="cart.html"><img src="images/cart.png" alt=""></a></li>
                 </ul>
+
+                <img class="menu-icon" src="/image1/menu_icon.png" alt="menu-icon">
+
+
             </nav>
+            <div class="mobile-nav">
+                <ul>
+                    <div>
+                        <li> <a href="index.html"> Home</a></li>
+                        <hr class="divider">
+                    </div>
+                    <div>
+                        <li> <a href="product.html"> Product </a></li>
+                        <hr class="divider">
+                    </div>
+                    <div>
+                        <li> <a href=""> About</a></li>
+                        <hr class="divider">
+                    </div>
+                    <div>
+                        <li> <a href=""> Contact</a></li>
+                        <hr class="divider">
+                    </div>
+                    <div>
+                        <li> <a href="account.html"> Account</a></li>
+                        <hr class="divider">
+                    </div>
+                    <li> <a href="cart.html"><img src="images/cart.png" alt=""></a></li>
+                </ul>
+                <span class="closing-icon">X</span>
+            </div>
+        </div>
     </header>
     <section>
         <div class="container">
-            <div class="cart-header">
+            <div class="cart-header-desktop">
                 <p> Product</p>
                 <p> Quantity</p>
                 <p> Sub-total</p>
             </div>
-            <div class="cart-item">
-                <div class="cart-img">
-                    <img src="image1/product1.jpg" alt="">
-                    <div>
-                        <p>
-                            Lumene Lipgloss
-                        </p>
-                        <p>
-                            Price:$10.00
-                        </p>
-                        <span> Remove</span>
-                    </div>
-                </div>
-                <div>
-                    <h6>
-                        1
-                    </h6>
-                </div>
-                <h5>
-                    $10.00
-                </h5>
+            <div class="cart-header-mobile">
+                <p> Your Cart (3 items)</p>
             </div>
-            <div class="cart-item">
-                <div class="cart-img">
-                    <img src="image1/product2.jpg" alt="">
-                    <div>
-                        <p>
-                            MS Fiuda Lipgloss
-                        </p>
-                        <p>
-                            Price:$25.00
-                        </p>
-                        <span> Remove</span>
+            <div class="cart-item-container">
+                <div class="cart-item">
+                    <div class="cart-img">
+                        <img src="image1/product1.jpg" alt="">
+                        <div>
+                            <p>
+                                Lumene Lipgloss
+                            </p>
+                            <p>
+                                Price:$10.00
+                            </p>
+                            <span> Remove</span>
+                        </div>
                     </div>
-                </div>
-                <div>
-                    <h6>
-                        1
-                    </h6>
-                </div>
-                <h5>
-                    $25.00
-                </h5>
-            </div>
-            <div class="cart-item">
-                <div class="cart-img">
-                    <img src="image1/product10.jpg" alt="">
-                    <div>
-                        <p>
-                            Bath and shower gel
-                        </p>
-                        <p>
-                            Price:$120.00
-                        </p>
-                        <span> Remove</span>
+                    <div class="quantity-price-desktop">
+                        <input class="quantity" type="number" value="1" min="1" max="99" step="1">
+
                     </div>
+                    <h5 class="quantity-price-desktop">
+                        $10.00
+                    </h5>
+                    <div class="quantity-price-mobile">
+
+                        <input class="quantity" type="number" value="1" min="1" max="99" step="1">
+                        <h5>
+                            $10.00
+                        </h5>
+                    </div>
+
                 </div>
-                <div>
-                    <h6>
-                        1
-                    </h6>
+                <div class="cart-item">
+                    <div class="cart-img">
+                        <img src="image1/product2.jpg" alt="">
+                        <div>
+                            <p>
+                                MS Fiuda Lipgloss
+                            </p>
+                            <p>
+                                Price:$25.00
+                            </p>
+                            <span> Remove</span>
+                        </div>
+                    </div>
+                    <div class="quantity-price-desktop">
+                        <input class="quantity" type="number" value="1" min="1" max="99" step="1">
+
+                    </div>
+                    <h5 class="quantity-price-desktop">
+                        $25.00
+                    </h5>
+                    <div class="quantity-price-mobile">
+
+                        <input class="quantity" type="number" value="1" min="1" max="99" step="1">
+                        <h5>
+                            $25.00
+                        </h5>
+                    </div>
+
                 </div>
-                <h5>
-                    $120.00
-                </h5>
+                <div class="cart-item">
+                    <div class="cart-img">
+                        <img src="image1/product10.jpg" alt="">
+                        <div>
+                            <p>
+                                Bath and shower gel
+                            </p>
+                            <p>
+                                Price:$120.00
+                            </p>
+                            <span> Remove</span>
+                        </div>
+                    </div>
+                    <div class="quantity-price-desktop">
+                        <input class="quantity" type="number" value="1" min="1" max="99" step="1">
+
+                    </div>
+                    <h5 class="quantity-price-desktop">
+                        $120.00
+                    </h5>
+                    <div class="quantity-price-mobile">
+
+                        <input class="quantity" type="number" value="1" min="1" max="99" step="1">
+                        <h5>
+                            $120.00
+                        </h5>
+                    </div>
+
+                </div>
             </div>
         </div>
     </section>
@@ -123,6 +180,7 @@
             </div>
         </div>
     </section>
+    <script src="script.js"></script>
 </body>
 
 </html>
